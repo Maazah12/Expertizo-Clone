@@ -1,32 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expertizo | Modern Solutions</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css">
   <link rel="stylesheet" href="styles.css">
-  <title>Modern Solutions</title>
 </head>
-
 <body>
-  <!-- Header -->
   <header class="header">
-    <div class="container">
-      <!-- Logo -->
-      <a href="index.html" class="logo">
-        <img src="https://www.expertizo.pk/assets/img/logo.png" alt="Expertizo Logo">
-      </a>
-      <!-- Navigation -->
+    <div class="header-container">
+      <a href="#home" class="logo"><img src="images/logo.webp" alt="Expertizo Logo"></a>
+      <input type="checkbox" id="menu-btn" class="menu-check">
+      <label for="menu-btn" class="menu-toggle" aria-label="Toggle menu"><i class="bi bi-list"></i></label>
       <nav class="navbar">
         <ul class="nav-list">
-          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#home">Home</a></li>
           <li class="dropdown">
             <a href="#services" class="nav-link">Services <i class="bi bi-chevron-down"></i></a>
             <ul class="dropdown-menu">
-              <li><a href="https://www.spaces.expertizo.pk/" target="_blank" rel="noopener noreferrer">Expertizo
-                  Spaces</a></li>
-              <li><a href="https://www.expertizouniversity.pk/" target="_blank" rel="noopener noreferrer">Expertizo
-                  University</a></li>
+              <li><a href="https://www.spaces.expertizo.pk/" target="_blank" rel="noopener noreferrer">Expertizo Spaces</a></li>
+              <li><a href="https://www.expertizouniversity.pk/" target="_blank" rel="noopener noreferrer">Expertizo University</a></li>
             </ul>
           </li>
           <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
@@ -35,8 +30,7 @@
           <li class="dropdown">
             <a href="#product" class="nav-link">Product <i class="bi bi-chevron-down"></i></a>
             <ul class="dropdown-menu">
-              <li><a href="https://www.thecowmandi.expertizo.pk/" target="_blank" rel="noopener noreferrer">The Cow
-                  Mandi</a></li>
+              <li><a href="https://www.thecowmandi.expertizo.pk/" target="_blank" rel="noopener noreferrer">The Cow Mandi</a></li>
             </ul>
           </li>
           <li><a class="nav-link" href="#contact">Contact</a></li>
@@ -45,380 +39,144 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="content">
-      <h1>We offer modern solutions for growing your business</h1>
-      <p>We help businesses digitally transform, build new products, and accelerate digital teams.</p>
-      <a href="#contact" class="btn">Contact Us →</a>
-    </div>
-    <div class="image">
-      <img src="https://www.expertizo.pk/assets/gifs/mobile-app2.gif" alt="Mobile UI">
-    </div>
-  </section>
-  <section id="about" class="about">
-    <div class="content">
-      <h3>Who We Are</h3>
-      <h2>Unleashing Digital Brilliance: Meet Our Web App Wizards</h2>
-      <p>
-        At Expertizo, we are a passionate team of web app aficionados on a mission to redefine
-        digital excellence. With a keen eye for design and a flair for innovation, we craft powerful
-        and user-centric web applications that drive growth and elevate brands. Our relentless
-        pursuit of perfection and commitment to cutting-edge technologies enable us to create
-        seamless, scalable, and secure web experiences. Join us on this digital journey and unlock
-        the true potential of your online presence. Let's turn your ideas into reality!
-      </p>
-    </div>
-    <img src="https://www.expertizo.pk/assets/img/about.jpg" alt="About Us" height="418.5px" width="558px">
-  </section>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>We offer modern solutions for growing your business</h1>
+        <p>We help businesses digitally transform, build new products, and accelerate digital teams.</p>
+        <a href="#contact" class="btn">Contact Us →</a>
+      </div>
+      <div class="hero-img"><img src="images/mobile-app2.gif" alt="Mobile UI"></div>
+    </section>
 
+    <section id="about" class="about">
+      <div class="about-text">
+        <h3>Who We Are</h3>
+        <h2>Unleashing Digital Brilliance: Meet Our Web App Wizards</h2>
+        <p>At Expertizo, we are a passionate team of web app aficionados on a mission to redefine digital excellence. With a keen eye for design and a flair for innovation, we craft powerful and user-centric web applications that drive growth and elevate brands. Our relentless pursuit of perfection and commitment to cutting-edge technologies enable us to create seamless, scalable, and secure web experiences. Join us on this digital journey and unlock the true potential of your online presence. Let's turn your ideas into reality!</p>
+      </div>
+      <img src="images/about.webp" alt="About Us">
+    </section>
 
-  <section id="technology" class="technology">
-    <div class="container">
-      <header class="section-header">
-        <h2>Technologies</h2>
-        <h1>We Have Expertise On:</h1>
-      </header>
+    <section id="technology" class="technology">
+      <div class="container">
+        <header class="section-header"><h2>Technologies</h2><h1>We Have Expertise On:</h1></header>
+        <div class="tech-logos">
+          <div class="logo-item"><img src="images/react.png" alt="React" class="logo-img"></div>
+          <div class="logo-item"><img src="images/nextjs.png" alt="Next.js" class="logo-img"></div>
+          <div class="logo-item"><img src="images/mongodb.png" alt="MongoDB" class="logo-img"></div>
+          <div class="logo-item"><img src="images/tailwind.png" alt="Tailwind CSS" class="logo-img"></div>
+          <div class="logo-item"><img src="images/firebase.png" alt="Firebase" class="logo-img"></div>
+          <div class="logo-item"><img src="images/redux.png" alt="Redux" class="logo-img"></div>
+          <div class="logo-item"><img src="images/nodejs.png" alt="Node.js" class="logo-img"></div>
+        </div>
+      </div>
+    </section>
 
-      <div class="tech-logos">
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/react.png" alt="React" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/nextjs.png" alt="Next.js" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/mongodb.png" alt="MongoDB" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/tailwind.png" alt="Tailwind CSS" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/firebase.png" alt="Firebase" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/redux.png" alt="Redux" class="logo-img">
-        </div>
-        <div class="logo-item">
-          <img src="https://www.expertizo.pk/assets/img/technology/nodejs.png" alt="Node.js" class="logo-img">
+    <section id="services" class="services">
+      <div class="container">
+        <header class="section-header"><h2>What We Offer</h2><h1>Comprehensive Services and Solutions</h1></header>
+        <div class="service-cards">
+          <div class="service-card"><i class="ri-code-s-slash-line icon"></i><h3>Web App Development</h3><p>Efficient, innovative web app development bringing your ideas to life with cutting-edge technology and design.</p></div>
+          <div class="service-card"><i class="ri-links-line icon"></i><h3>Blockchain Development</h3><p>Empower projects with secure, transparent, and efficient blockchain solutions. Transforming industries through innovative development.</p></div>
+          <div class="service-card"><i class="ri-smartphone-line icon"></i><h3>Mobile App Development</h3><p>Crafting innovative mobile apps to elevate user experiences, transforming ideas into seamless digital realities.</p></div>
+          <div class="service-card"><i class="ri-palette-line icon"></i><h3>Graphics Designing</h3><p>Transforming ideas into stunning visuals - your partner for creative, impactful, and tailored graphic designs.</p></div>
+          <div class="service-card"><i class="ri-graduation-cap-line icon"></i><h3>Trainings</h3><p>Master web &amp; app development through our comprehensive training. Code, design, and deploy with expert guidance.</p><a href="https://expertizouniversity.pk" target="_blank" rel="noopener noreferrer" class="read-more">More Info <i class="bi bi-arrow-right"></i></a></div>
+          <div class="service-card"><i class="ri-building-line icon"></i><h3>Spaces</h3><p>We provide well-designed &amp; equipped spaces for training programs, meetings, conferences, workshops &amp; other events.</p><a href="https://www.spaces.expertizo.pk/" target="_blank" rel="noopener noreferrer" class="read-more">More Info <i class="bi bi-arrow-right"></i></a></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="services" class="services">
-    <div class="container">
-      <header class="section-header">
-        <h2>What We Offer</h2>
-        <h1>Comprehensive Services and Solutions</h1>
-      </header>
+    <section class="core-values">
+      <div class="cv-image"><img src="images/Core_values.webp" alt="Core Values Illustration"></div>
+      <div class="cv-content">
+        <h2>Core Values</h2>
+        <h3>What Sets Us Apart.</h3>
+        <div class="values-grid">
+          <div class="value-box"><span class="check"></span><p>Innovation</p></div>
+          <div class="value-box"><span class="check"></span><p>Commitment</p></div>
+          <div class="value-box"><span class="check"></span><p>Goals</p></div>
+          <div class="value-box"><span class="check"></span><p>Team Work</p></div>
+          <div class="value-box"><span class="check"></span><p>Responsibility</p></div>
+          <div class="value-box"><span class="check"></span><p>Satisfaction</p></div>
+        </div>
+      </div>
+    </section>
 
-      <div class="service-cards">
-        <div class="service-card 1">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Web App Development</h3>
-          <p>Efficient, innovative web app development bringing your ideas to life with cutting-edge technology and
-            design.</p>
-        </div>
-        <div class="service-card 2">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Blockchain Development</h3>
-          <p>Empower projects with secure, transparent, and efficient blockchain solutions. Transforming industries
-            through innovative development.</p>
-        </div>
-        <div class="service-card 3">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Mobile App Development</h3>
-          <p>Crafting innovative mobile apps to elevate user experiences, transforming ideas into seamless digital
-            realities.</p>
-        </div>
-        <div class="service-card 4">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Graphics Designing</h3>
-          <p>Transforming ideas into stunning visuals - your partner for creative, impactful, and tailored graphic
-            designs.</p>
-        </div>
-        <div class="service-card 5">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Trainings</h3>
-          <p>Master web & app development through our comprehensive training. Code, design, and deploy with expert
-            guidance.</p>
-          <a href="https://expertizouniversity.pk" target="_blank" class="read-more">More Info <i
-              class="bi bi-arrow-right"></i></a>
-        </div>
-        <div class="service-card 6">
-          <div class="icon">
-            <i class="ri-discuss-line icon"></i>
-          </div>
-          <h3>Spaces</h3>
-          <p>We provide well-designed & equipped spaces for training programs, meetings, conferences, workshops & other
-            events.</p>
-          <a href="https://www.spaces.expertizo.pk/" target="_blank" class="read-more">More Info <i
-              class="bi bi-arrow-right"></i></a>
-        </div>
+    <section id="portfolio" class="portfolio">
+      <h2>Portfolio</h2>
+      <h3>Check our latest work</h3>
+      <div class="cards-container">
+        <div class="card" tabindex="0"><img src="images/pinched2.webp" alt="Pinched" loading="lazy"><div class="overlay"><h4>Pinched</h4><p>Pinched is a mobile app here to revolutionize the agricultural job recruitment industry.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/growers-app1.webp" alt="Growers App" loading="lazy"><div class="overlay"><h4>Growers App</h4><p>Growers App connects farmers and sellers to manage farm operations, pick-ups, and harvest histories through a unified mobile platform.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/bistroChat2.webp" alt="Bistro Chat" loading="lazy"><div class="overlay"><h4>Bistro Chat</h4><p>With BistroChat you can book a restaurant in Hong Kong within 10 sec! Just chat directly with the staff and confirm your booking.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/sesire2.webp" alt="Sesire" loading="lazy"><div class="overlay"><h4>Sesire</h4><p>Sesire is an inclusive content platform that enables Creators to customize the experience and monetization of their fan's engagement in a safe and easy way.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/outlier6.webp" alt="Outlier" loading="lazy"><div class="overlay"><h4>Outlier</h4><p>An online education platform that offers intro-level college courses online at a relatively affordable price.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/stringr2.webp" alt="Stringr" loading="lazy"><div class="overlay"><h4>Stringr</h4><p>Stringr is a powerful remote video newsgathering solution for broadcast and online journalism.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/timeSeal2.webp" alt="TimeSeal" loading="lazy"><div class="overlay"><h4>TimeSeal</h4><p>Advanced Blockchain Timestamping for Uncompromising Data Integrity.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/visely6.webp" alt="Visely" loading="lazy"><div class="overlay"><h4>Visely</h4><p>The website provides recorded lectures and one-on-one tutoring for a comprehensive learning experience.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/BSV1.webp" alt="BSV Blockchain" loading="lazy"><div class="overlay"><h4>BSV Blockchain</h4><p>Reliable open source software, providing the fundamental requirements for enterprise grade blockchain applications.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/voodootube1.webp" alt="VoodooTube" loading="lazy"><div class="overlay"><h4>VoodooTube</h4><p>VoodooTube is an AI-driven video automation platform that generates, manages, and schedules video content for YouTube and Facebook.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/ai-interviewer1.webp" alt="AI Interviewer" loading="lazy"><div class="overlay"><h4>AI Interviewer</h4><p>AI Interviewer is an automated interview platform that conducts and evaluates candidate interviews using AI.</p></div></div>
+        <div class="card" tabindex="0"><img src="images/aidev1.webp" alt="AIDev" loading="lazy"><div class="overlay"><h4>AIDev</h4><p>AIDev is an AI-powered development platform that helps developers generate, refine, and test code using multiple collaborating AI agents.</p></div></div>
       </div>
-    </div>
-  </section>
-  <!-- Portfolio Section -->
-  <section class="core-values">
-    <div class="image">
-      <img src="https://www.expertizo.pk/assets/img/features.png" alt="Core Values Illustration">
-    </div>
-    <div class="content">
-      <h2>CORE VALUES</h2>
-      <h3>What Sets Us Apart.</h3>
-      <div class="values-grid">
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Innovation</p>
-        </div>
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Commitment</p>
-        </div>
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Goals</p>
-        </div>
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Team Work</p>
-        </div>
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Responsibility</p>
-        </div>
-        <div class="value-box">
-          <span class="check"></span>
-          <p>Satisfaction</p>
-        </div>
-      </div>
-    </div>
+    </section>
 
-  </section>
-  <section class="portfolio">
-    <h2>PORTFOLIO</h2>
-    <h3>Check our latest work</h3>
-    <div class="cards-container">
-      <!-- Card 1 -->
-      <label for="modal-1" class="card">
-        <img src="https://www.expertizo.pk/assets/img/pinched.jpg" alt="Card 1">
-        <div class="overlay">
-          <h4>Pinched</h4>
-          <p>Pinched is a mobile app here to revolutionize the agricultural job recruitment industry.</p>
-        </div>
-      </label>
-      <!-- Card 2 -->
-      <label for="modal-2" class="card">
-        <img src="https://www.expertizo.pk/assets/img/bistroChat.png" alt="Card 2">
-        <div class="overlay">
-          <h4>Bistro Chat</h4>
-          <p>with BistroChat you can book a restaurant in Hong Kong within 10 sec! Just chat directly
-            with the staff and confirm your booking.</p>
-        </div>
-      </label>
-      <!-- Card 3 -->
-      <label for="modal-3" class="card">
-        <img src="https://www.expertizo.pk/assets/img/sesire.png" alt="Card 3">
-        <div class="overlay">
-          <h4>Sesire</h4>
-          <p>Sesire is an inclusive content platform that enables Creators to customize the experience and monetization
-            of their fan's engagement in a safe and easy way.</p>
-        </div>
-      </label>
-      <!-- Card 4 -->
-      <label for="modal-4" class="card">
-        <img src="https://www.expertizo.pk/assets/img/outlier-3.png" alt="Card 4">
-        <div class="overlay">
-          <h4>Outlier</h4>
-          <p>An online education platform that offers intro-level college courses online at a relatively affordable
-            price</p>
-        </div>
-      </label>
-      <!-- Card 5 -->
-      <label for="modal-5" class="card">
-        <img src="https://www.expertizo.pk/assets/img/stringr.png" alt="Card 5">
-        <div class="overlay">
-          <h4>Stringr</h4>
-          <p>Stringr is a powerful remote video newsgathering solution for broadcast and online journalism.</p>
-        </div>
-      </label>
-      <!-- Card 6 -->
-      <label for="modal-6" class="card">
-        <img src="https://www.expertizo.pk/assets/img/timeSeal.png" alt="Card 6">
-        <div class="overlay">
-          <h4>Timeseal</h4>
-          <p>Advanced Blockchain Timestamping for Uncompromising Data Integrity</p>
-        </div>
-      </label>
-      <!-- Card 7 -->
-      <label for="modal-7" class="card">
-        <img src="https://www.expertizo.pk/assets/img/my2cents.png" alt="Card 7">
-        <div class="overlay">
-          <h4>My2cents</h4>
-          <p>Blockchain-based web 3.0 social platform</p>
-        </div>
-      </label>
-      <!-- Card 8 -->
-      <label for="modal-8" class="card">
-        <img src="https://www.expertizo.pk/assets/img/visely.png" alt="Card 8">
-        <div class="overlay">
-          <h4>Visely</h4>
-          <p>The website provides recorded lectures and one-on-one tutoring for a comprehensive learning
-            experience.</p>
-        </div>
-      </label>
-      <!-- Card 9 -->
-      <label for="modal-9" class="card">
-        <img src="https://www.expertizo.pk/assets/img/BSV.png" alt="Card 9">
-        <div class="overlay">
-          <h4>BSV</h4>
-          <p>Reliable open source software, providing the fundamental requirements for enterprise grade blockchain
-            applications.</p>
-        </div>
-      </label>
-      <!-- Card 10 -->
-      <label for="modal-10" class="card">
-        <img src="https://www.expertizo.pk/assets/img/Nftana.png" alt="Card 10">
-        <div class="overlay">
-          <h4>Nftana</h4>
-          <p>The NFT-based platform is a marketplace where users can buy and sell non-fungible tokens (NFTs)</p>
-        </div>
-      </label>
-      <!-- Card 11 -->
-      <label for="modal-11" class="card">
-        <img src="https://www.expertizo.pk/assets/img/bsvblockchain.png" alt="Card 11">
-        <div class="overlay">
-          <h4>Bitcoin Association</h4>
-          <p>Bitcoin Association is a non-profit association (Verein) based in Switzerland and the global industry
-            organisation which advances Bitcoin SV (BSV)</p>
-        </div>
-      </label>
-      <!-- Card 12 -->
-      <label for="modal-12" class="card">
-        <img src="https://www.expertizo.pk/assets/img/sphereTrax1.png" alt="Card 12">
-        <div class="overlay">
-          <h4>Sphere Trax</h4>
-          <p>SphereTrax is an unparalleled search engine for music, a carefully curated gallery of soundtracks and songs
-            and an all-in-one solution for licensing music</p>
-        </div>
-      </label>
-    </div>
+    <section id="recommendation" class="testimonial-container">
+      <h2 class="slider-title">What they are saying about us</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial-card"><p>"Expertizo is a great team to work with. I will be sure to hire them for my next projects."</p><div class="avatar">JL</div><h4>John Larson</h4><span>Entrepreneur</span></div>
+        <div class="testimonial-card"><p>"He has solved a complex task and made both front-end and back-end work perfectly."</p><div class="avatar">SG</div><h4>Saul Goodman</h4><span>CEO &amp; Founder</span></div>
+        <div class="testimonial-card"><p>"The job has been done fast. Communication was easy, and availability was great."</p><div class="avatar">SW</div><h4>Sara Wilson</h4><span>Designer</span></div>
+      </div>
+    </section>
 
-  </section>
-  <div class="testimonial-container">
-    <h2 class="slider-title">What they are saying about us</h2>
-    <div class="testimonial-slider">
-      <div class="testimonial-card active">
-        <p>"Expertizo is a great team to work with. I will be sure to hire them for my next projects."</p>
-        <img src="person1.jpg" alt="John Larson">
-        <h4>John Larson</h4>
-        <span>Entrepreneur</span>
+    <section id="careers" class="career-section">
+      <h2 class="career-title">Navigating your career journey.</h2>
+      <div class="career-cards">
+        <div class="career-card"><img src="images/values-1.webp" alt="Internship"><h3>INTERNSHIP</h3><span class="tag">Self Learning Experience</span><p>We are providing internship for those who have at least clear idea of HTML, CSS, JS, PWA. This opportunity leads towards a permanent job. Show your best work!</p><a href="mailto:info@expertizo.pk?subject=Internship%20Application" class="apply-btn">Apply Now →</a></div>
+        <div class="career-card"><img src="images/values-2.webp" alt="Business Sales Executive"><h3>Business Sales Executive - Closer</h3><span class="tag">1+ Year Experience</span><p>Are you passionate about driving business growth? We are looking for skilled individuals with a strong background in Tech and Software Sales.</p><a href="mailto:info@expertizo.pk?subject=Sales%20Executive%20Application" class="apply-btn">Apply Now →</a></div>
+        <div class="career-card"><img src="images/values-3.webp" alt="Creative Designer"><h3>Creative Designer</h3><span class="tag">2+ Years Experience</span><p>Join us as a creative designer! Use your artistic skills to bring ideas to life and contribute to impactful marketing campaigns.</p><a href="mailto:info@expertizo.pk?subject=Designer%20Application" class="apply-btn">Apply Now →</a></div>
       </div>
-      <div class="testimonial-card">
-        <p>"He has solved a complex task and made both front-end and back-end work perfectly."</p>
-        <img src="person2.jpg" alt="Saul Goodman">
-        <h4>Saul Goodman</h4>
-        <span>CEO & Founder</span>
-      </div>
-      <div class="testimonial-card">
-        <p>"The job has been done fast. Communication was easy, and availability was great."</p>
-        <img src="person3.jpg" alt="Sara Wilson">
-        <h4>Sara Wilson</h4>
-        <span>Designer</span>
-      </div>
-    </div>
-  </div>
-  <div class="career-section">
-    <h2 class="career-title">Navigating your career journey.</h2>
-    <div class="career-cards">
-      <!-- Card 1 -->
-      <div class="career-card">
-        <img src="https://www.expertizo.pk/assets/img/values-1.png" alt="Internship">
-        <h3>INTERNSHIP</h3>
-        <span class="tag">Self Learning Experience</span>
-        <p>We are providing internship for those who have at least clear idea of HTML, CSS, JS, PWA. This opportunity leads towards a permanent job. Show your best work!</p>
-        <a href="#" class="apply-btn">Apply Now →</a>
-      </div>
-      <!-- Card 2 -->
-      <div class="career-card">
-        <img src="https://www.expertizo.pk/assets/img/values-3.png" alt="Business Sales Executive">
-        <h3>Business Sales Executive - Closer</h3>
-        <span class="tag">1+ Year Experience</span>
-        <p>Are you passionate about driving business growth? We are looking for skilled individuals with a strong background in Tech and Software Sales.</p>
-        <a href="#" class="apply-btn">Apply Now →</a>
-      </div>
-      <!-- Card 3 -->
-      <div class="career-card">
-        <img src="https://www.expertizo.pk/assets/img/values-3.png" alt="Creative Designer">
-        <h3>Creative Designer</h3>
-        <span class="tag">2+ Years Experience</span>
-        <p>Join us as a creative designer! Use your artistic skills to bring ideas to life and contribute to impactful marketing campaigns.</p>
-        <a href="#" class="apply-btn">Apply Now →</a>
-      </div>
-    </div>
-  </div>
-  <div class="contact-section">
-    <h2 class="contact-title">Let's start a conversation</h2>
-    <div class="contact-container">
-      <!-- Left Section -->
-      <div class="contact-info">
-        <div class="info-box">
-          <i class="icon">📍</i>
-          <h3>Address</h3>
-          <p>Office No. 5, Mazhar Arcade, Bahadurabad Karachi, Pakistan</p>
+    </section>
+
+    <section id="product" class="product">
+      <h2>Our Product</h2>
+      <p>Explore what we have built for the market.</p>
+      <a href="https://www.thecowmandi.expertizo.pk/" target="_blank" rel="noopener noreferrer" class="btn">Visit The Cow Mandi →</a>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2 class="contact-title">Let's start a conversation</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="info-box"><i class="bi bi-geo-alt-fill icon"></i><h3>Address</h3><p>Office No. 5, Mazhar Arcade, Bahadurabad Karachi, Pakistan</p></div>
+          <div class="info-box"><i class="bi bi-clock-fill icon"></i><h3>Open Hours</h3><p>Monday - Friday<br>9:00AM - 05:00PM</p></div>
+          <div class="info-box"><i class="bi bi-envelope-fill icon"></i><h3>Email Us</h3><p>info@expertizo.pk</p></div>
+          <div class="info-box"><i class="bi bi-telephone-fill icon"></i><h3>Call Us</h3><p>021-33325791</p></div>
         </div>
-        <div class="info-box">
-          <i class="icon">⏰</i>
-          <h3>Open Hours</h3>
-          <p>Monday - Friday<br>9:00AM - 05:00PM</p>
-        </div>
-        <div class="info-box">
-          <i class="icon">✉️</i>
-          <h3>Email Us</h3>
-          <p>info@expertizo.pk</p>
-        </div>
-        <div class="info-box">
-          <i class="icon">📞</i>
-          <h3>Call Us</h3>
-          <p>021-33325791</p>
+        <div class="contact-form">
+          <form action="mailto:info@expertizo.pk" method="post" enctype="text/plain">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your Name" required>
+              <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <textarea name="message" placeholder="Message" rows="4" required></textarea>
+            <button type="submit" class="send-btn">Send Message</button>
+          </form>
         </div>
       </div>
-  
-      <!-- Right Section -->
-      <div class="contact-form">
-        <form>
-          <div class="form-row">
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-          </div>
-          <input type="text" placeholder="Subject" required>
-          <textarea placeholder="Message" rows="4" required></textarea>
-          <button type="submit" class="send-btn">Send Message</button>
+      <div class="newsletter">
+        <h3>Our Newsletter</h3>
+        <form class="newsletter-form" action="mailto:info@expertizo.pk?subject=Newsletter%20Subscription" method="post" enctype="text/plain">
+          <input type="email" name="newsletter_email" placeholder="Email address..." required>
+          <button type="submit" class="subscribe-btn">Subscribe</button>
         </form>
       </div>
-    </div>
-  
-    <!-- Newsletter Section -->
-    <div class="newsletter">
-      <h3>Our Newsletter</h3>
-      <form class="newsletter-form">
-        <input type="email" placeholder="Email address..." required>
-        <button type="submit" class="subscribe-btn">Subscribe</button>
-      </form>
-    </div>
-  </div>
-  
-</body>
+    </section>
+  </main>
 
+  <footer class="footer"><p>© 2026 Expertizo. All rights reserved.</p></footer>
+</body>
 </html>
